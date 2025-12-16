@@ -1,0 +1,4 @@
+GitLens v16.2.1 activating in SAP Business Application Studio (1.103.1) on the web; language='en', logLevel='warn', defaultDateLocale='null' (f50097cf-9909-47f8-8f8e-6702a72ff40b|ea952fd6-8841-4227-ad97-86f3d13180f51765859164020)
+To enable debug logging, set `"gitlens.outputLevel": "debug"` or run "GitLens: Enable Debug Logging" from the Command Palette
+[2025-12-16 04:26:08.757] loadLocalRepoDataMap
+EntryNotFound (FileSystemError): Error: ENOENT: no such file or directory, open '/home/user/.local/share/gk/repoMapping.json'
