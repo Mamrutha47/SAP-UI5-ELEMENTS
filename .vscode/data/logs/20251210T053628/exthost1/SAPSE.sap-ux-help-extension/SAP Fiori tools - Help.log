@@ -1,0 +1,1 @@
+2025-12-10 05:37:39.523 [error] AppFolders: Error storing search cache: Error: ENOENT: no such file or directory, mkdir '/home/user/.fioritools/search-cache'

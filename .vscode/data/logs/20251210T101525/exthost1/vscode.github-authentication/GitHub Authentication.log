@@ -1,0 +1,1 @@
+2025-12-10 10:16:11.711 [error] failed to read the github credentianls file: EntryNotFound (FileSystemError): Error: ENOENT: no such file or directory, open '/home/user/.vscode-copilot-secrets.json'

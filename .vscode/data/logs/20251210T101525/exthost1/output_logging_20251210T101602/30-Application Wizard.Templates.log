@@ -1,0 +1,32 @@
+   create ../../../home/user/project2/webapp/Component.js
+   create ../../../home/user/project2/webapp/index.html
+   create ../../../home/user/project2/webapp/manifest.json
+   create ../../../home/user/project2/webapp/i18n/i18n.properties
+   create ../../../home/user/project2/.gitignore
+   create ../../../home/user/project2/package.json
+   create ../../../home/user/project2/ui5-local.yaml
+   create ../../../home/user/project2/ui5.yaml
+   create ../../../home/user/project2/webapp/model/models.js
+   create ../../../home/user/project2/webapp/controller/App.controller.js
+   create ../../../home/user/project2/webapp/css/style.css
+   create ../../../home/user/project2/webapp/view/App.view.xml
+   create ../../../home/user/project2/webapp/view/Main.view.xml
+   create ../../../home/user/project2/webapp/controller/Main.controller.js
+   create ../../../home/user/project2/webapp/test/integration/AllJourneys.js
+   create ../../../home/user/project2/webapp/test/integration/NavigationJourney.js
+   create ../../../home/user/project2/webapp/test/integration/arrangements/Startup.js
+   create ../../../home/user/project2/webapp/test/integration/opaTests.qunit.html
+   create ../../../home/user/project2/webapp/test/integration/opaTests.qunit.js
+   create ../../../home/user/project2/webapp/test/integration/pages/App.js
+   create ../../../home/user/project2/webapp/test/integration/pages/Main.js
+   create ../../../home/user/project2/webapp/test/unit/AllTests.js
+   create ../../../home/user/project2/webapp/test/unit/controller/Main.controller.js
+   create ../../../home/user/project2/webapp/test/unit/unitTests.qunit.html
+   create ../../../home/user/project2/webapp/test/unit/unitTests.qunit.js
+   create ../../../home/user/project2/webapp/test/testsuite.qunit.js
+   create ../../../home/user/project2/webapp/test/testsuite.qunit.html
+   create ../../../home/user/project2/README.md
+   create ../../../home/user/project2/.appGenInfo.json
+          
+No change to package.json was detected. No package manager install will be executed.
+    force ../../../home/user/.vscode/launch.json

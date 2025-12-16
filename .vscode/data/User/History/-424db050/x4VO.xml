@@ -1,0 +1,11 @@
+<mvc:View controllerName="com.amrutha.project2.project2.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="Paragraph">
+    <content>
+    <Text text="">
+    </Text>
+    </content>
+
+    </Page>
+</mvc:View>
